@@ -1,6 +1,6 @@
 # Ollama
 
-> Version: `0.35.1` | Image: `ollama/ollama:0.35.1` | Upstream: https://github.com/ollama/ollama
+> Version: `0.40.22` | Image: `ollama/ollama:0.40.22` | Upstream: https://github.com/ollama/ollama
 
 Local LLM inference server providing GPU-accelerated open-weight model execution on the QNAP NAS for internal homelab AI workloads.
 
